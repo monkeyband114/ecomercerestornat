@@ -1,0 +1,57 @@
+{
+  "intents": [
+    {"tags": "greetings",
+    "patterns": ["hey", "hi", "hello", "good day", "good afternoon", "good evening", "good morning"],
+    "response": ["good day to you whats your name"]
+    },
+
+    {"tags": "nameAsk",
+    "patterns": ["im ", "i am ", "you can call me "],
+    "response": [" im travHAM19 , what buying  today"]
+    },
+
+    {"tags": "name",
+    "patterns": ["whats your name ", "you are  ", "what would i call you  "],
+    "response": ["im travHAM19", "i am travham but you can call me harmony what do you want to buy"]
+    },
+
+    {"tags": "Inquiry",
+    "patterns": ["im asking about", "i wanted to know about ", "making inquiry about", "how much is ", "what is the cost of", "i wish to know"],
+    "response": ["give the name of the dish you want to buy we have fried rice, jellof rice and coconut rice"]
+    },
+
+    {"tags": "fried",
+    "patterns": ["fried rice", "fried rice and chicken", "i want to buy fried rice"],
+    "response": ["nice , will you like anything with it"]
+    },
+     {"tags": "jellof",
+    "patterns": ["jellof rice", "jellof rice and chicken", "i want to buy jellof rice" ],
+    "response": ["nice of you to ask ,  will you like anything with it we have chicken fish, beef and  plantain"]
+    },
+    {"tags": "chicken",
+    "patterns": ["yes i would like chicken", "yes chicken", "chicken"],
+    "response": ["okay that will be N2500"]
+    },
+
+    {"tags": "chicken and beef",
+    "patterns": ["yes i would like chicken and beef", "yes chicken and beef", "chicken and beef"],
+    "response": ["okay that will cost you N2800"]
+    },
+    
+    {"tags": "beef",
+    "patterns": ["yes i would like beef", "yes beef", "beef"],
+    "response": ["okay that will cost you N2200"]
+    },
+
+    {"tags": "fish",
+    "patterns": [ "yes i would like fish", "yes fish", "fish"],
+    "response": ["okay that will cost you N2400"]
+    },
+
+    {"tags": "pay",
+    "patterns": ["how can i pay", "how do i make payment", "okay can i pay now ", "where do i pay", " thanks were can i pay"],
+    "response": ["you can pay using the code below the button at the end of the page", "you can pay ur card and bank transfer the link is here http//yourmonycom"]
+    }
+  ]
+}
+
